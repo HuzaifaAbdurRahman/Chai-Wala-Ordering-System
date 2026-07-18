@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Chai Wala</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🍵 Chai Wala</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="admin.html">Admin</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Special Chai Menu</h2>
+            <div class="row">
+                <!-- Masala Chai -->
+                <div class="col-md-4 mb-4">
+                    <div class="card tea-card h-100">
+                        <img src="https://images.unsplash.com/photo-1597318130874-b0b3e6a83e3a?w=400" class="card-img-top" alt="Masala Chai">
+                        <div class="card-body">
+                            <h5 class="card-title">Masala Chai</h5>
+                            <p class="card-text">Traditional spiced tea with ginger, cardamom, and cloves</p>
+                            <p class="text-warning fw-bold">PKR 80</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Ginger Chai -->
+                <div class="col-md-4 mb-4">
+                    <div class="card tea-card h-100">
+                        <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=400" class="card-img-top" alt="Ginger Chai">
+                        <div class="card-body">
+                            <h5 class="card-title">Ginger Chai</h5>
+                            <p class="card-text">Strong tea infused with fresh ginger for that extra kick</p>
+                            <p class="text-warning fw-bold">PKR 70</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cardamom Chai -->
+                <div class="col-md-4 mb-4">
+                    <div class="card tea-card h-100">
+                        <img src="https://images.unsplash.com/photo-1563822249366-3a98b6d4e5c0?w=400" class="card-img-top" alt="Cardamom Chai">
+                        <div class="card-body">
+                            <h5 class="card-title">Cardamom Chai</h5>
+                            <p class="card-text">Aromatic tea with premium green cardamom</p>
+                            <p class="text-warning fw-bold">PKR 90</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Doodh Patti -->
+                <div class="col-md-4 mb-4">
+                    <div class="card tea-card h-100">
+                        <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=400" class="card-img-top" alt="Doodh Patti">
+                        <div class="card-body">
+                            <h5 class="card-title">Doodh Patti</h5>
+                            <p class="card-text">Creamy milk tea boiled to perfection</p>
+                            <p class="text-warning fw-bold">PKR 60</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Green Tea -->
+                <div class="col-md-4 mb-4">
+                    <div class="card tea-card h-100">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400" class="card-img-top" alt="Green Tea">
+                        <div class="card-body">
+                            <h5 class="card-title">Green Tea</h5>
+                            <p class="card-text">Healthy and refreshing green tea</p>
+                            <p class="text-warning fw-bold">PKR 100</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card shadow">
+                        <div class="card-body p-5">
+                            <h3 class="text-center mb-4">Place Your Order</h3>
+                            <form id="orderForm">
+                                <div class="mb-3">
+                                    <label for="customerName" class="form-label">Customer Name *</label>
+                                    <input type="text" class="form-control" id="customerName" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number *</label>
+                                    <input type="number" class="form-control" id="phone" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="teaType" class="form-label">Tea Type *</label>
+                                    <select class="form-select" id="teaType" required>
+                                        <option value="">Select Tea Type</option>
+                                        <option value="Masala Chai">Masala Chai - PKR 80</option>
+                                        <option value="Ginger Chai">Ginger Chai - PKR 70</option>
+                                        <option value="Cardamom Chai">Cardamom Chai - PKR 90</option>
+                                        <option value="Doodh Patti">Doodh Patti - PKR 60</option>
+                                        <option value="Green Tea">Green Tea - PKR 100</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="quantity" class="form-label">Quantity *</label>
+                                    <input type="number" class="form-control" id="quantity" min="1" value="1" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="instructions" class="form-label">Extra Instructions</label>
+                                    <textarea class="form-control" id="instructions" rows="3" placeholder="e.g., Less sugar, extra milk..."></textarea>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-warning btn-lg">Place Order</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="orderToast" class="toast" role="alert">
+            <div class="toast-header bg-success text-white">
+                <strong class="me-auto">Success!</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Your order has been placed successfully!
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0">© 2024 Chai Wala | Created by Huzaifa Abdurehman - Air University</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const order = {
+                id: Date.now(),
+                customer: document.getElementById('customerName').value,
+                phone: document.getElementById('phone').value,
+                tea: document.getElementById('teaType').value,
+                qty: parseInt(document.getElementById('quantity').value),
+                note: document.getElementById('instructions').value,
+                status: "Pending"
+            };
+            
+            saveOrder(order);
+            
+            // Show toast
+            const toast = new bootstrap.Toast(document.getElementById('orderToast'));
+            toast.show();
+            
+            // Redirect after 1 second
+            setTimeout(() => {
+                window.location.href = 'order-success.html';
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
